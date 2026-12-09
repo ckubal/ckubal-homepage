@@ -1843,7 +1843,9 @@ const recordCollection = [
     { artist: "2 chainz", album: "pretty girls like trap music", year: 2017, cover: "2-chainz-pretty-girls-like-trap-music.jpg" },
     { artist: "2pac", album: "greatest hits", year: 1998, cover: "2pac-greatest-hits.jpg" },
     { artist: "50 cent", album: "get rich or die tryin'", year: 2003, cover: "50-cent-get-rich-or-die-tryin.jpg" },
+    { artist: "alanis morissette", album: "jagged little pill", year: 1995, cover: "alanis-morissette-jagged-little-pill.jpg" },
     { artist: "amy winehouse", album: "back to black", year: 2006, cover: "amy-winehouse-back-to-black.jpg" },
+    { artist: "anderson .paak & cordae", album: "heavy is the crown", year: 2026, cover: "anderson-paak-cordae-heavy-is-the-crown.jpg" },
     { artist: "andrew bird", album: "armchair apocrypha", year: 2007, cover: "andrew-bird-armchair-apocrypha.jpg" },
     { artist: "andrew bird", album: "the mysterious production of eggs", year: 2005, cover: "andrew-bird-mysterious-production-of-eggs.jpg" },
     { artist: "asap rocky", album: "long.live.a$ap", year: 2013, cover: "asap-rocky-long-live-asap.jpg" },
@@ -1880,6 +1882,7 @@ const recordCollection = [
     { artist: "daft punk", album: "random access memories", year: 2013, cover: "daft-punk-random-access-memories.jpg" },
     { artist: "das racist", album: "relax", year: 2011, cover: "das-racist-relax.jpg" },
     { artist: "dave", album: "we're all alone in this together", year: 2021, cover: "dave-were-all-alone.jpg" },
+    { artist: "dave", album: "the boy who played the harp", year: 2025, cover: "dave-the-boy-who-played-the-harp.jpg" },
     { artist: "death cab for cutie", album: "plans", year: 2005, cover: "death-cab-for-cutie-plans.jpg" },
     { artist: "desaparecidos", album: "read music, speak spanish", year: 2002, cover: "desaparecidos-read-music-speak-spanish.jpg" },
     { artist: "dmx", album: "flesh of my flesh blood of my blood", year: 1998, cover: "dmx-flesh-of-my-flesh.jpg" },
@@ -1890,6 +1893,7 @@ const recordCollection = [
     { artist: "drake & future", album: "what a time to be alive", year: 2015, cover: "drake-future-what-a-time-to-be-alive.jpg" },
     { artist: "dr. dre", album: "the chronic", year: 1992, cover: "dr-dre-chronic.jpg" },
     { artist: "dr. dre", album: "2001", year: 1999, cover: "dr-dre-2001.jpg" },
+    { artist: "the early november", album: "the room's too cold", year: 2003, cover: "the-early-november-the-rooms-too-cold.jpg" },
     { artist: "eminem", album: "infinite", year: 1996, cover: "eminem-infinite.jpg" },
     { artist: "eminem", album: "the slim shady lp", year: 1999, cover: "eminem-slim-shady-lp.jpg" },
     { artist: "eminem", album: "the marshall mathers lp", year: 2000, cover: "eminem-marshall-mathers-lp.jpg" },
@@ -1909,7 +1913,9 @@ const recordCollection = [
     { artist: "glass animals", album: "i love you so f***ing much.", year: 2024, cover: "glass-animals-i-love-you-so-fucking-much.jpg" },
     { artist: "gratitude", album: "gratitude", year: 2005, cover: "gratitude-gratitude.jpg" },
     { artist: "green day", album: "dookie", year: 1994, cover: "green-day-dookie.jpg" },
+    { artist: "hellogoodbye", album: "ep", year: 2004, cover: "hellogoodbye-ep.jpg" },
     { artist: "hobo johnson", album: "the fall of hobo johnson", year: 2019, cover: "hobo-johnson-fall-of-hobo-johnson.jpg" },
+    { artist: "i can make a mess like nobody's business", album: "i can make a mess like nobody's business", year: 2004, cover: "i-can-make-a-mess-like-nobodys-business.jpg" },
     { artist: "incubus", album: "make yourself", year: 1999, cover: "incubus-make-yourself.jpg" },
     { artist: "incubus", album: "morning view", year: 2001, cover: "incubus-morning-view.jpg" },
     { artist: "j. cole", album: "the fall off", year: 2026, cover: "j-cole-the-fall-off.jpg" },
@@ -1920,6 +1926,7 @@ const recordCollection = [
     { artist: "jay-z", album: "the blueprint", year: 2001, cover: "jay-z-blueprint.jpg" },
     { artist: "jay-z", album: "the black album", year: 2003, cover: "jay-z-black-album.jpg" },
     { artist: "jay-z & kanye west", album: "watch the throne", year: 2011, cover: "jay-z-kanye-west-watch-the-throne.jpg" },
+    { artist: "jimmy eat world", album: "bleed american", year: 2001, cover: "jimmy-eat-world-bleed-american.jpg" },
     { artist: "john coltrane", album: "a love supreme", year: 1965, cover: "john-coltrane-love-supreme.jpg" },
     { artist: "jorja smith", album: "lost & found", year: 2018, cover: "jorja-smith-lost-and-found.jpg" },
     { artist: "kanye west", album: "the college dropout", year: 2004, cover: "kanye-west-college-dropout.jpg" },
@@ -1949,6 +1956,7 @@ const recordCollection = [
     { artist: "mac miller", album: "circles", year: 2020, cover: "mac-miller-circles.jpg" },
     { artist: "mac miller", album: "npr music tiny desk concert", year: 2021, cover: "mac-miller-tiny-desk.jpg" },
     { artist: "mase", album: "harlem world", year: 1997, cover: "mase-harlem-world.jpg" },
+    { artist: "matchbook romance", album: "stories and alibis", year: 2003, cover: "matchbook-romance-stories-and-alibis.jpg" },
     { artist: "mgmt", album: "oracular spectacular", year: 2008, cover: "mgmt-oracular-spectacular.jpg" },
     { artist: "minus the bear", album: "menos el oso", year: 2005, cover: "minus-the-bear-menos-el-oso.jpg" },
     { artist: "modest mouse", album: "we were dead before the ship even sank", year: 2007, cover: "modest-mouse-we-were-dead.jpg" },
@@ -1962,6 +1970,7 @@ const recordCollection = [
     { artist: "notorious b.i.g.", album: "life after death", year: 1997, cover: "notorious-big-life-after-death.jpg" },
     { artist: "olivia rodrigo", album: "sour", year: 2021, cover: "olivia-rodrigo-sour.jpg" },
     { artist: "panic! at the disco", album: "a fever you can't sweat out", year: 2005, cover: "panic-at-the-disco-fever.jpg" },
+    { artist: "phoebe bridgers", album: "lost weekend", year: 2026, cover: "phoebe-bridgers-lost-weekend.jpg" },
     { artist: "phoenix", album: "wolfgang amadeus phoenix", year: 2009, cover: "phoenix-wolfgang-amadeus-phoenix.jpg" },
     { artist: "the postal service", album: "give up", year: 2003, cover: "the-postal-service-give-up.jpg" },
     { artist: "puff daddy & the family", album: "no way out", year: 1997, cover: "puff-daddy-no-way-out.jpg" },
@@ -1977,6 +1986,7 @@ const recordCollection = [
     { artist: "sigur rós", album: "( )", year: 2002, cover: "sigur-ros-parentheses.jpg" },
     { artist: "sigur rós", album: "takk...", year: 2005, cover: "sigur-ros-takk.jpg" },
     { artist: "something corporate", album: "leaving through the window", year: 2002, cover: "something-corporate-leaving-through-the-window.jpg" },
+    { artist: "stars", album: "in our bedroom after the war", year: 2007, cover: "stars-in-our-bedroom-after-the-war.jpg" },
     { artist: "the streets", album: "original pirate material", year: 2002, cover: "the-streets-original-pirate-material.jpg" },
     { artist: "the streets", album: "a grand don't come for free", year: 2004, cover: "the-streets-grand-dont-come-for-free.jpg" },
     { artist: "the strokes", album: "is this it", year: 2001, cover: "the-strokes-is-this-it.jpg" },
@@ -1990,6 +2000,7 @@ const recordCollection = [
     { artist: "taylor swift", album: "evermore", year: 2020, cover: "taylor-swift-evermore.jpg" },
     { artist: "tegan and sara", album: "heartthrob", year: 2013, cover: "tegan-and-sara-heartthrob.jpg" },
     { artist: "third eye blind", album: "third eye blind", year: 1997, cover: "third-eye-blind-third-eye-blind.jpg" },
+    { artist: "thursday", album: "full collapse", year: 2001, cover: "thursday-full-collapse.jpg" },
     { artist: "tyler, the creator", album: "call me if you get lost", year: 2021, cover: "tyler-the-creator-call-me-if-you-get-lost.jpg" },
     { artist: "vampire weekend", album: "vampire weekend", year: 2008, cover: "vampire-weekend-vampire-weekend.jpg" },
     { artist: "vampire weekend", album: "contra", year: 2010, cover: "vampire-weekend-contra.jpg" },
@@ -2308,7 +2319,7 @@ function startStripGlide(swiper, perSlideMs = 2500) {
 let recordDataPromise = null;
 function loadRecordData() {
     if (!recordDataPromise) {
-        recordDataPromise = fetch('assets/records.json?v=20261105a')
+        recordDataPromise = fetch('assets/records.json?v=20261208a')
             .then(r => (r.ok ? r.json() : {}))
             .catch(() => ({}));
     }

@@ -20514,5 +20514,1292 @@
   "flags": [
    "no explicit tracks on the chosen version (may simply be a clean record)"
   ]
+ },
+ "alanis-morissette-jagged-little-pill.jpg": {
+  "artist": "alanis morissette",
+  "album": "jagged little pill",
+  "year": 1995,
+  "spotify": {
+   "id": "09AwlP99cHfKVNKv4FC8VW",
+   "name": "Jagged Little Pill",
+   "artists": [
+    "Alanis Morissette"
+   ],
+   "release_date": "1995",
+   "album_type": "album",
+   "total_tracks": 13,
+   "url": "https://open.spotify.com/album/09AwlP99cHfKVNKv4FC8VW",
+   "label": "Maverick",
+   "explicit_tracks": 2,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "All I Really Want",
+     "ms": 284640,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "You Oughta Know",
+     "ms": 249200,
+     "explicit": true
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "Perfect",
+     "ms": 187893,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "Hand in My Pocket",
+     "ms": 221706,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "Right Through You",
+     "ms": 175826,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "Forgiven",
+     "ms": 300266,
+     "explicit": false
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "You Learn",
+     "ms": 239640,
+     "explicit": false
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "Head Over Feet",
+     "ms": 265040,
+     "explicit": false
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "Mary Jane",
+     "ms": 280626,
+     "explicit": false
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "Ironic",
+     "ms": 225933,
+     "explicit": false
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "Not the Doctor",
+     "ms": 227600,
+     "explicit": false
+    },
+    {
+     "n": 12,
+     "disc": 1,
+     "title": "Wake Up",
+     "ms": 293800,
+     "explicit": false
+    },
+    {
+     "n": 13,
+     "disc": 1,
+     "title": "You Oughta Know - Jimmy the Saint Blend",
+     "ms": 492960,
+     "explicit": true
+    }
+   ],
+   "score": 1.05
+  },
+  "musicbrainz": {
+   "release_group": "ee3d18ed-d6a8-37c7-a964-41bbdb6d59f1",
+   "title": "Jagged Little Pill",
+   "first_release": "1995-06-09",
+   "release": "0c72e8d4-98a6-3a14-a407-8927d142edc2",
+   "release_date": "1995",
+   "country": "AU",
+   "track_count": 13,
+   "mb_in_spotify": 1.0,
+   "spotify_in_mb": 1.0
+  },
+  "flags": []
+ },
+ "anderson-paak-cordae-heavy-is-the-crown.jpg": {
+  "artist": "anderson .paak & cordae",
+  "album": "heavy is the crown",
+  "year": 2026,
+  "spotify": {
+   "id": "1pbMoqpMgCyjPefcJ9PKdq",
+   "name": "Heavy Is The Crown",
+   "artists": [
+    "Anderson .Paak",
+    "Cordae"
+   ],
+   "release_date": "2026-10-23",
+   "album_type": "album",
+   "total_tracks": 11,
+   "url": "https://open.spotify.com/album/1pbMoqpMgCyjPefcJ9PKdq",
+   "label": "APESHIT + EMPIRE / Hi Level + Mass Appeal",
+   "explicit_tracks": 11,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "58th Floor",
+     "ms": 175021,
+     "explicit": true
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "Airbender",
+     "ms": 88586,
+     "explicit": true
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "I'm On",
+     "ms": 233239,
+     "explicit": true
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "A Good Day",
+     "ms": 151072,
+     "explicit": true
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "You're Mine",
+     "ms": 167431,
+     "explicit": true
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "Days Go By",
+     "ms": 202458,
+     "explicit": true
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "Crown",
+     "ms": 159271,
+     "explicit": true
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "Days Like This",
+     "ms": 203892,
+     "explicit": true
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "Karma Tax",
+     "ms": 134550,
+     "explicit": true
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "Helpless",
+     "ms": 218921,
+     "explicit": true
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "Godfather II",
+     "ms": 183388,
+     "explicit": true
+    }
+   ],
+   "score": 0.961
+  },
+  "musicbrainz": {
+   "release_group": "89d1a299-a5c2-4751-bd03-1b803ef3c27a",
+   "title": "Heavy Is the Crown",
+   "first_release": "2026-10-23",
+   "release": "7c3b2535-e448-4ef7-abeb-613d9e3fb87a",
+   "release_date": "2026-10-23",
+   "country": "XW",
+   "track_count": 11,
+   "mb_in_spotify": 1.0,
+   "spotify_in_mb": 1.0
+  },
+  "flags": []
+ },
+ "dave-the-boy-who-played-the-harp.jpg": {
+  "artist": "dave",
+  "album": "the boy who played the harp",
+  "year": 2025,
+  "spotify": {
+   "id": "24f1GFXCkViGoRpmGqlSSl",
+   "name": "The Boy Who Played the Harp",
+   "artists": [
+    "Dave"
+   ],
+   "release_date": "2025-10-23",
+   "album_type": "album",
+   "total_tracks": 10,
+   "url": "https://open.spotify.com/album/24f1GFXCkViGoRpmGqlSSl",
+   "label": "Neighbourhood",
+   "explicit_tracks": 9,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "History (feat. James Blake)",
+     "ms": 246960,
+     "explicit": true
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "175 Months",
+     "ms": 274000,
+     "explicit": true
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "No Weapons (feat. Jim Legxacy)",
+     "ms": 198256,
+     "explicit": true
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "Chapter 16 (feat. Kano)",
+     "ms": 380816,
+     "explicit": true
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "Raindance (feat. Tems)",
+     "ms": 219743,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "Selfish (feat. James Blake)",
+     "ms": 271898,
+     "explicit": true
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "My 27th Birthday",
+     "ms": 471666,
+     "explicit": true
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "Marvellous",
+     "ms": 181050,
+     "explicit": true
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "Fairchild",
+     "ms": 346506,
+     "explicit": true
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "The Boy Who Played the Harp",
+     "ms": 277765,
+     "explicit": true
+    }
+   ],
+   "score": 1.05
+  },
+  "musicbrainz": {
+   "release_group": "294a95df-6261-4f19-bbd1-0057baf0bd4d",
+   "title": "The Boy Who Played the Harp",
+   "first_release": "2025-10-23",
+   "release": "2004f952-58d6-4f8e-8b4e-ee61f3e13f11",
+   "release_date": "2025-10-24",
+   "country": "XE",
+   "track_count": 10,
+   "mb_in_spotify": 0.9,
+   "spotify_in_mb": 0.9
+  },
+  "flags": []
+ },
+ "the-early-november-the-rooms-too-cold.jpg": {
+  "artist": "the early november",
+  "album": "the room's too cold",
+  "year": 2003,
+  "spotify": {
+   "id": "5Su20B0iK3QnfxJ0lUiSgn",
+   "name": "The Room's Too Cold",
+   "artists": [
+    "The Early November"
+   ],
+   "release_date": "2003-10-07",
+   "album_type": "album",
+   "total_tracks": 11,
+   "url": "https://open.spotify.com/album/5Su20B0iK3QnfxJ0lUiSgn",
+   "label": "Drive Thru Records",
+   "explicit_tracks": 0,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "Ever So Sweet",
+     "ms": 259853,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "Something That Produces Results",
+     "ms": 162266,
+     "explicit": false
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "The Mountain Range In My Living Room",
+     "ms": 251626,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "Sesame, Smeshame",
+     "ms": 255240,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "Baby Blue",
+     "ms": 190960,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "The Course Of Human Life",
+     "ms": 292120,
+     "explicit": false
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "Dinner At The Money Table",
+     "ms": 237413,
+     "explicit": false
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "Exchanging Two Hundred",
+     "ms": 267400,
+     "explicit": false
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "My Sleep Pattern Changed",
+     "ms": 216306,
+     "explicit": false
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "Fluxy",
+     "ms": 199213,
+     "explicit": false
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "Everything's Too Cold...But You're So Hot",
+     "ms": 394026,
+     "explicit": false
+    }
+   ],
+   "score": 1.05
+  },
+  "musicbrainz": {
+   "release_group": "5e2dd4d3-a13e-3ada-a8ac-c65428693161",
+   "title": "The Room’s Too Cold",
+   "first_release": "2003-10-07",
+   "release": "4a0f8e76-6ee5-400e-9c3b-62a2261cf120",
+   "release_date": "2003",
+   "country": "US",
+   "track_count": 11,
+   "mb_in_spotify": 1.0,
+   "spotify_in_mb": 1.0
+  },
+  "flags": [
+   "no explicit tracks on the chosen version (may simply be a clean record)"
+  ]
+ },
+ "hellogoodbye-ep.jpg": {
+  "artist": "hellogoodbye",
+  "album": "ep",
+  "year": 2004,
+  "spotify": {
+   "id": null,
+   "name": "EP",
+   "artists": [
+    "hellogoodbye"
+   ],
+   "release_date": "2004",
+   "album_type": "album",
+   "total_tracks": 6,
+   "url": "https://open.spotify.com/album/3jvPitZklUhXl5SEDZxOvW",
+   "label": null,
+   "link_label": "play on spotify",
+   "explicit_tracks": 0,
+   "override": true,
+   "score": 1.0,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "Shimmy Shimmy Quarter Turn (Take It Back To Square One)",
+     "ms": 0,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "Call N Return (Say That You're Into Me)",
+     "ms": 0,
+     "explicit": false
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "Bonnie Taylor Shake Down...2K1",
+     "ms": 0,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "Jesse Buy Nothing...Go To Prom Anyways",
+     "ms": 0,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "Dear Jamie...Sincerely Me",
+     "ms": 0,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "Bonnie Taylor Shake Down...2K4",
+     "ms": 0,
+     "explicit": false
+    }
+   ]
+  },
+  "flags": []
+ },
+ "i-can-make-a-mess-like-nobodys-business.jpg": {
+  "artist": "i can make a mess like nobody's business",
+  "album": "i can make a mess like nobody's business",
+  "year": 2004,
+  "spotify": {
+   "id": "1dnDVwyvWKtrMWlBZgCdck",
+   "name": "I Can Make A Mess Like Nobody's Business",
+   "artists": [
+    "I Can Make A Mess"
+   ],
+   "release_date": "2004-01-01",
+   "album_type": "album",
+   "total_tracks": 15,
+   "url": "https://open.spotify.com/album/1dnDVwyvWKtrMWlBZgCdck",
+   "label": "Drive Thru Records",
+   "explicit_tracks": 0,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "Track 1",
+     "ms": 127053,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "Whispering",
+     "ms": 216146,
+     "explicit": false
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "So I Finally Decided To Give Myself A Reason",
+     "ms": 186866,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "Timshel",
+     "ms": 231986,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "The Best Happiness Money Can Buy",
+     "ms": 107333,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "An Oak Tree Stands Beside A Linden",
+     "ms": 254586,
+     "explicit": false
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "But When the Little Fellow Came Close and Put Both Arms around His Mother, and Kissed Her in an Appealing Boyish Fashion, She Was Moved to Tenderness",
+     "ms": 213093,
+     "explicit": false
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "Track 8",
+     "ms": 265320,
+     "explicit": false
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "Track 9",
+     "ms": 194373,
+     "explicit": false
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "The Kindler Burns",
+     "ms": 173813,
+     "explicit": false
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "End Of The Background Noise",
+     "ms": 285760,
+     "explicit": false
+    },
+    {
+     "n": 12,
+     "disc": 1,
+     "title": "Track 12",
+     "ms": 234946,
+     "explicit": false
+    },
+    {
+     "n": 13,
+     "disc": 1,
+     "title": "Track 13",
+     "ms": 224026,
+     "explicit": false
+    },
+    {
+     "n": 14,
+     "disc": 1,
+     "title": "I Know The Sum And Substance Of My Evil",
+     "ms": 269826,
+     "explicit": false
+    },
+    {
+     "n": 15,
+     "disc": 1,
+     "title": "Salvy",
+     "ms": 180826,
+     "explicit": false
+    }
+   ],
+   "score": 0.929
+  },
+  "musicbrainz": {
+   "release_group": "9f3f22e4-31f9-34e3-a9ac-2fbbf4640c6d",
+   "title": "I Can Make a Mess Like Nobody's Business",
+   "first_release": "2004-10-26",
+   "release": "ef77304f-302c-4ab3-8303-79914646e7a9",
+   "release_date": "2004-10-26",
+   "country": "US",
+   "track_count": 15,
+   "mb_in_spotify": 0.67,
+   "spotify_in_mb": 0.67
+  },
+  "flags": [
+   "no explicit tracks on the chosen version (may simply be a clean record)",
+   "MusicBrainz tracklist only 67% covered by Spotify version (15 vs 15 tracks)"
+  ]
+ },
+ "jimmy-eat-world-bleed-american.jpg": {
+  "artist": "jimmy eat world",
+  "album": "bleed american",
+  "year": 2001,
+  "spotify": {
+   "id": "0UJhhj5bn5AGAjryFnhueP",
+   "name": "Bleed American",
+   "artists": [
+    "Jimmy Eat World"
+   ],
+   "release_date": "2001-07-17",
+   "album_type": "album",
+   "total_tracks": 11,
+   "url": "https://open.spotify.com/album/0UJhhj5bn5AGAjryFnhueP",
+   "label": "Interscope",
+   "explicit_tracks": 0,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "Bleed American",
+     "ms": 181493,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "A Praise Chorus",
+     "ms": 243506,
+     "explicit": false
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "The Middle",
+     "ms": 165853,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "Your House",
+     "ms": 286146,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "Sweetness",
+     "ms": 220026,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "Hear You Me",
+     "ms": 284373,
+     "explicit": false
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "If You Don't, Don't",
+     "ms": 273200,
+     "explicit": false
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "Get It Faster",
+     "ms": 261933,
+     "explicit": false
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "Cautioners",
+     "ms": 321306,
+     "explicit": false
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "The Authority Song",
+     "ms": 217213,
+     "explicit": false
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "My Sundown",
+     "ms": 347866,
+     "explicit": false
+    }
+   ],
+   "score": 1.05
+  },
+  "musicbrainz": {
+   "release_group": "a92d9f5f-60a3-3e7d-a0a3-e028c29e5ca5",
+   "title": "Bleed American",
+   "first_release": "2001-07-17",
+   "release": "19bbd234-9b33-4854-9926-c06cc9530797",
+   "release_date": "2001",
+   "country": "US",
+   "track_count": 12,
+   "mb_in_spotify": 0.92,
+   "spotify_in_mb": 1.0
+  },
+  "flags": [
+   "no explicit tracks on the chosen version (may simply be a clean record)"
+  ]
+ },
+ "matchbook-romance-stories-and-alibis.jpg": {
+  "artist": "matchbook romance",
+  "album": "stories and alibis",
+  "year": 2003,
+  "spotify": {
+   "id": "3noNYURcHV9wsBSHJE0kiL",
+   "name": "Stories And Alibis",
+   "artists": [
+    "Matchbook Romance"
+   ],
+   "release_date": "2003-09-23",
+   "album_type": "album",
+   "total_tracks": 13,
+   "url": "https://open.spotify.com/album/3noNYURcHV9wsBSHJE0kiL",
+   "label": "Epitaph",
+   "explicit_tracks": 0,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "Introduction",
+     "ms": 94077,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "Your Stories, My Alibis",
+     "ms": 285944,
+     "explicit": false
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "Playing for Keeps",
+     "ms": 225373,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "Promise",
+     "ms": 256226,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "Lovers & Liars",
+     "ms": 199066,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "Tiger Lily",
+     "ms": 183466,
+     "explicit": false
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "Shadows Like Statues",
+     "ms": 269200,
+     "explicit": false
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "My Eyes Burn",
+     "ms": 259106,
+     "explicit": false
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "She'll Never Understand",
+     "ms": 238733,
+     "explicit": false
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "If All Else Fails",
+     "ms": 347800,
+     "explicit": false
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "Stay Tonight",
+     "ms": 202266,
+     "explicit": false
+    },
+    {
+     "n": 12,
+     "disc": 1,
+     "title": "The Greatest Fall of All Time",
+     "ms": 244293,
+     "explicit": false
+    },
+    {
+     "n": 13,
+     "disc": 1,
+     "title": "(Untitled Secret Track)",
+     "ms": 187386,
+     "explicit": false
+    }
+   ],
+   "score": 1.05
+  },
+  "musicbrainz": {
+   "release_group": "3666b390-89f4-3bd8-9689-7db9c4fe30fe",
+   "title": "Stories and Alibis",
+   "first_release": "2003-09-22",
+   "release": "7be8e529-aaf7-4b38-a0d3-d94b2b4ac943",
+   "release_date": "2003-09-22",
+   "country": "XE",
+   "track_count": 12,
+   "mb_in_spotify": 1.0,
+   "spotify_in_mb": 0.92
+  },
+  "flags": [
+   "no explicit tracks on the chosen version (may simply be a clean record)"
+  ]
+ },
+ "phoebe-bridgers-lost-weekend.jpg": {
+  "artist": "phoebe bridgers",
+  "album": "lost weekend",
+  "year": 2026,
+  "spotify": {
+   "id": "2NSzwyYvQvdOQAoEjrlw9c",
+   "name": "Lost Weekend",
+   "artists": [
+    "Phoebe Bridgers"
+   ],
+   "release_date": "2026-08-14",
+   "album_type": "album",
+   "total_tracks": 16,
+   "url": "https://open.spotify.com/album/2NSzwyYvQvdOQAoEjrlw9c",
+   "label": "Dead Oceans",
+   "explicit_tracks": 0,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "The Outside",
+     "ms": 237708,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "Lost Boys",
+     "ms": 254614,
+     "explicit": false
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "Kill Me",
+     "ms": 281544,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "The Governor’s Waltz",
+     "ms": 207205,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "Bobby",
+     "ms": 239007,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "Lost Weekend",
+     "ms": 218689,
+     "explicit": false
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "Haunted",
+     "ms": 214482,
+     "explicit": false
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "Panorama",
+     "ms": 166882,
+     "explicit": false
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "Still Standing",
+     "ms": 236205,
+     "explicit": false
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "Liberty Tree",
+     "ms": 197624,
+     "explicit": false
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "Never Going Back!",
+     "ms": 102513,
+     "explicit": false
+    },
+    {
+     "n": 12,
+     "disc": 1,
+     "title": "Other Plans",
+     "ms": 140001,
+     "explicit": false
+    },
+    {
+     "n": 13,
+     "disc": 1,
+     "title": "Lost Parade",
+     "ms": 55879,
+     "explicit": false
+    },
+    {
+     "n": 14,
+     "disc": 1,
+     "title": "I Can’t Wait",
+     "ms": 217205,
+     "explicit": false
+    },
+    {
+     "n": 15,
+     "disc": 1,
+     "title": "As Above",
+     "ms": 264817,
+     "explicit": false
+    },
+    {
+     "n": 16,
+     "disc": 1,
+     "title": "Lost Weekend (Reprise)",
+     "ms": 128568,
+     "explicit": false
+    }
+   ],
+   "score": 1.05
+  },
+  "musicbrainz": {
+   "release_group": "706578f8-fb48-47f2-806d-a047dc408332",
+   "title": "Lost Weekend",
+   "first_release": "2026-08-14",
+   "release": "10e011a6-d875-4fc6-aeae-0449310cee0f",
+   "release_date": "2026-08-14",
+   "country": "US",
+   "track_count": 16,
+   "mb_in_spotify": 1.0,
+   "spotify_in_mb": 1.0
+  },
+  "flags": [
+   "no explicit tracks on the chosen version (may simply be a clean record)"
+  ]
+ },
+ "stars-in-our-bedroom-after-the-war.jpg": {
+  "artist": "stars",
+  "album": "in our bedroom after the war",
+  "year": 2007,
+  "spotify": {
+   "id": "4I9BDOOxpLw2ClFDRhTJaN",
+   "name": "In Our Bedroom After The War",
+   "artists": [
+    "Stars"
+   ],
+   "release_date": "2007-09-25",
+   "album_type": "album",
+   "total_tracks": 13,
+   "url": "https://open.spotify.com/album/4I9BDOOxpLw2ClFDRhTJaN",
+   "label": "Arts & Crafts",
+   "explicit_tracks": 0,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "The Beginning After The End",
+     "ms": 140066,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "The Night Starts Here",
+     "ms": 293226,
+     "explicit": false
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "Take Me To The Riot",
+     "ms": 228466,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "My Favourite Book",
+     "ms": 245466,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "Midnight Coward",
+     "ms": 224933,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "The Ghost Of Genova Heights",
+     "ms": 275600,
+     "explicit": false
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "Personal",
+     "ms": 247173,
+     "explicit": false
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "Barricade",
+     "ms": 231466,
+     "explicit": false
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "Window Bird",
+     "ms": 284160,
+     "explicit": false
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "Bitches In Tokyo",
+     "ms": 170306,
+     "explicit": false
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "Life 2: The Unhappy Ending",
+     "ms": 256426,
+     "explicit": false
+    },
+    {
+     "n": 12,
+     "disc": 1,
+     "title": "Today Will Be Better, I Swear!",
+     "ms": 349440,
+     "explicit": false
+    },
+    {
+     "n": 13,
+     "disc": 1,
+     "title": "In Our Bedroom After The War",
+     "ms": 406893,
+     "explicit": false
+    }
+   ],
+   "score": 1.05
+  },
+  "musicbrainz": {
+   "release_group": "8c7833b8-7c3d-3645-b190-0a110edcc926",
+   "title": "In Our Bedroom After the War",
+   "first_release": "2007-07-10",
+   "release": "04ea5f92-d9c9-4565-985c-f76e9b501247",
+   "release_date": "2007-07-10",
+   "country": "XW",
+   "track_count": 13,
+   "mb_in_spotify": 1.0,
+   "spotify_in_mb": 1.0
+  },
+  "flags": [
+   "no explicit tracks on the chosen version (may simply be a clean record)"
+  ]
+ },
+ "thursday-full-collapse.jpg": {
+  "artist": "thursday",
+  "album": "full collapse",
+  "year": 2001,
+  "spotify": {
+   "id": "5HMT2y9yUoPH7yYhnyIpQo",
+   "name": "Full Collapse",
+   "artists": [
+    "Thursday"
+   ],
+   "release_date": "2001-04-10",
+   "album_type": "album",
+   "total_tracks": 12,
+   "url": "https://open.spotify.com/album/5HMT2y9yUoPH7yYhnyIpQo",
+   "label": "Victory Records",
+   "explicit_tracks": 0,
+   "tracks": [
+    {
+     "n": 1,
+     "disc": 1,
+     "title": "A0001",
+     "ms": 36146,
+     "explicit": false
+    },
+    {
+     "n": 2,
+     "disc": 1,
+     "title": "Understanding In A Car Crash",
+     "ms": 264546,
+     "explicit": false
+    },
+    {
+     "n": 3,
+     "disc": 1,
+     "title": "Concealer",
+     "ms": 139040,
+     "explicit": false
+    },
+    {
+     "n": 4,
+     "disc": 1,
+     "title": "Autobiography Of A Nation",
+     "ms": 235626,
+     "explicit": false
+    },
+    {
+     "n": 5,
+     "disc": 1,
+     "title": "A Hole In The World",
+     "ms": 207853,
+     "explicit": false
+    },
+    {
+     "n": 6,
+     "disc": 1,
+     "title": "Cross Out The Eyes",
+     "ms": 248466,
+     "explicit": false
+    },
+    {
+     "n": 7,
+     "disc": 1,
+     "title": "Paris In Flames",
+     "ms": 273026,
+     "explicit": false
+    },
+    {
+     "n": 8,
+     "disc": 1,
+     "title": "I Am The Killer",
+     "ms": 215386,
+     "explicit": false
+    },
+    {
+     "n": 9,
+     "disc": 1,
+     "title": "Standing On The Edge Of Summer",
+     "ms": 222040,
+     "explicit": false
+    },
+    {
+     "n": 10,
+     "disc": 1,
+     "title": "Wind Up",
+     "ms": 263373,
+     "explicit": false
+    },
+    {
+     "n": 11,
+     "disc": 1,
+     "title": "How Long Is The Night?",
+     "ms": 344640,
+     "explicit": false
+    },
+    {
+     "n": 12,
+     "disc": 1,
+     "title": "I1100",
+     "ms": 100253,
+     "explicit": false
+    }
+   ],
+   "score": 1.05
+  },
+  "musicbrainz": {
+   "release_group": "66e69cb8-7771-3c66-a8b4-20a30cad2c23",
+   "title": "Full Collapse",
+   "first_release": "2001-04-10",
+   "release": "0348b387-ba22-42b9-9703-5308952d59dc",
+   "release_date": "2001-04-10",
+   "country": "US",
+   "track_count": 12,
+   "mb_in_spotify": 1.0,
+   "spotify_in_mb": 1.0
+  },
+  "flags": [
+   "no explicit tracks on the chosen version (may simply be a clean record)"
+  ]
  }
 }

@@ -52,5 +52,19 @@
  "puff-daddy-no-way-out.jpg": {
   "spotify_id": "4OGaOZUHLhSeiicZB909aL",
   "why": "spotify credits it to diddy; original 17-track release"
+ },
+ "hellogoodbye-ep.jpg": {
+  "url": "https://open.spotify.com/album/3jvPitZklUhXl5SEDZxOvW",
+  "name": "EP",
+  "link_label": "play on spotify",
+  "why": "spotify only has the 21-track 'EP With Bonus Tracks'; link there but list the original six-track ep",
+  "tracks": [
+   "Shimmy Shimmy Quarter Turn (Take It Back To Square One)",
+   "Call N Return (Say That You're Into Me)",
+   "Bonnie Taylor Shake Down...2K1",
+   "Jesse Buy Nothing...Go To Prom Anyways",
+   "Dear Jamie...Sincerely Me",
+   "Bonnie Taylor Shake Down...2K4"
+  ]
  }
 }

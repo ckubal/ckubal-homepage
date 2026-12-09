@@ -46,6 +46,8 @@
   - edition in title: "Take Care (Deluxe)"
 - **drake & future|what a time to be alive** (drake-future-what-a-time-to-be-alive.jpg) -> What A Time To Be Alive [https://open.spotify.com/album/1ozpmkWcCHwsQ4QTnxOOdT]
   - MusicBrainz tracklist only 0% covered by Spotify version (11 vs 11 tracks)
+- **the early november|the room's too cold** (the-early-november-the-rooms-too-cold.jpg) -> The Room's Too Cold [https://open.spotify.com/album/5Su20B0iK3QnfxJ0lUiSgn]
+  - no explicit tracks on the chosen version (may simply be a clean record)
 - **eminem|infinite** (eminem-infinite.jpg) -> no match
   - no spotify match (override: skip)
 - **fall out boy|take this to your grave** (fall-out-boy-take-this-to-your-grave.jpg) -> Take This to Your Grave [https://open.spotify.com/album/7l4nnHG7upOnUM4WvAjToY]
@@ -64,10 +66,15 @@
 - **gratitude|gratitude** (gratitude-gratitude.jpg) -> Gratitude (U.S. Version) [https://open.spotify.com/album/2DJbKUcnEax2iN9Rw26bKR]
   - no explicit tracks on the chosen version (may simply be a clean record)
   - edition in title: "Gratitude (U.S. Version)"
+- **i can make a mess like nobody's business|i can make a mess like nobody's business** (i-can-make-a-mess-like-nobodys-business.jpg) -> I Can Make A Mess Like Nobody's Business [https://open.spotify.com/album/1dnDVwyvWKtrMWlBZgCdck]
+  - no explicit tracks on the chosen version (may simply be a clean record)
+  - MusicBrainz tracklist only 67% covered by Spotify version (15 vs 15 tracks)
 - **incubus|morning view** (incubus-morning-view.jpg) -> Morning View [https://open.spotify.com/album/1rQZbncicoXyB64DqoH7OY]
   - no explicit tracks on the chosen version (may simply be a clean record)
 - **jay-z|vol. 2... hard knock life** (jay-z-vol-2-hard-knock-life.jpg) -> Vol.2... Hard Knock Life [https://open.spotify.com/album/3j1xCJdBMCl6wYQXurz2tb]
   - MusicBrainz tracklist only 64% covered by Spotify version (22 vs 14 tracks)
+- **jimmy eat world|bleed american** (jimmy-eat-world-bleed-american.jpg) -> Bleed American [https://open.spotify.com/album/0UJhhj5bn5AGAjryFnhueP]
+  - no explicit tracks on the chosen version (may simply be a clean record)
 - **john coltrane|a love supreme** (john-coltrane-love-supreme.jpg) -> A Love Supreme [https://open.spotify.com/album/7Eoz7hJvaX1eFkbpQxC5PA]
   - no explicit tracks on the chosen version (may simply be a clean record)
   - MusicBrainz tracklist only 67% covered by Spotify version (3 vs 4 tracks)
@@ -86,6 +93,8 @@
   - no MusicBrainz release group
 - **mac miller|npr music tiny desk concert** (mac-miller-tiny-desk.jpg) -> no match
   - no spotify match (override: skip)
+- **matchbook romance|stories and alibis** (matchbook-romance-stories-and-alibis.jpg) -> Stories And Alibis [https://open.spotify.com/album/3noNYURcHV9wsBSHJE0kiL]
+  - no explicit tracks on the chosen version (may simply be a clean record)
 - **minus the bear|menos el oso** (minus-the-bear-menos-el-oso.jpg) -> Menos El Oso [https://open.spotify.com/album/13nMzRLvgjY6boXNkN426H]
   - no explicit tracks on the chosen version (may simply be a clean record)
 - **new found glory|sticks and stones** (new-found-glory-sticks-and-stones.jpg) -> Sticks And Stones [https://open.spotify.com/album/29rNv6X8yQsCMiIOqkHud8]
@@ -98,6 +107,8 @@
   - edition in title: "Ready to Die (The Remaster; 2015 Remaster)"
 - **notorious b.i.g.|life after death** (notorious-big-life-after-death.jpg) -> Life After Death (2014 Remastered Edition) [https://open.spotify.com/album/7dRdaGSxgcBdJnrOviQRuB]
   - edition in title: "Life After Death (2014 Remastered Edition)"
+- **phoebe bridgers|lost weekend** (phoebe-bridgers-lost-weekend.jpg) -> Lost Weekend [https://open.spotify.com/album/2NSzwyYvQvdOQAoEjrlw9c]
+  - no explicit tracks on the chosen version (may simply be a clean record)
 - **phoenix|wolfgang amadeus phoenix** (phoenix-wolfgang-amadeus-phoenix.jpg) -> Wolfgang Amadeus Phoenix [https://open.spotify.com/album/7g4qoHjkYvfFkXJEZCjtc1]
   - no explicit tracks on the chosen version (may simply be a clean record)
 - **the postal service|give up** (the-postal-service-give-up.jpg) -> Give Up [https://open.spotify.com/album/1BSwkKATGVCMgNuN8ve7mz]
@@ -116,6 +127,8 @@
   - MusicBrainz tracklist only 0% covered by Spotify version (5 vs 11 tracks)
 - **something corporate|leaving through the window** (something-corporate-leaving-through-the-window.jpg) -> Leaving Through The Window [https://open.spotify.com/album/1yFFvTKFLIJhqa6DhXjzix]
   - no explicit tracks on the chosen version (may simply be a clean record)
+- **stars|in our bedroom after the war** (stars-in-our-bedroom-after-the-war.jpg) -> In Our Bedroom After The War [https://open.spotify.com/album/4I9BDOOxpLw2ClFDRhTJaN]
+  - no explicit tracks on the chosen version (may simply be a clean record)
 - **taking back sunday|tell all your friends** (taking-back-sunday-tell-all-your-friends.jpg) -> Tell All Your Friends (Remastered) [https://open.spotify.com/album/0gBSoXYKsE3HHZNbgMPnEg]
   - no explicit tracks on the chosen version (may simply be a clean record)
   - edition in title: "Tell All Your Friends (Remastered)"
@@ -128,6 +141,8 @@
 - **tegan and sara|heartthrob** (tegan-and-sara-heartthrob.jpg) -> Heartthrob [https://open.spotify.com/album/5IUJ6v408Z7pECC3BXUJxX]
   - no explicit tracks on the chosen version (may simply be a clean record)
 - **third eye blind|third eye blind** (third-eye-blind-third-eye-blind.jpg) -> Third Eye Blind [https://open.spotify.com/album/2gToC0XAblE9h3UZD6aAaQ]
+  - no explicit tracks on the chosen version (may simply be a clean record)
+- **thursday|full collapse** (thursday-full-collapse.jpg) -> Full Collapse [https://open.spotify.com/album/5HMT2y9yUoPH7yYhnyIpQo]
   - no explicit tracks on the chosen version (may simply be a clean record)
 - **vampire weekend|vampire weekend** (vampire-weekend-vampire-weekend.jpg) -> Vampire Weekend [https://open.spotify.com/album/7n8NJkGKAl2np1bXiRn0CY]
   - Spotify version has extra tracks not on canonical release (11 vs 3)
