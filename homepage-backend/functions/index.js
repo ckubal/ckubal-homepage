@@ -1796,6 +1796,7 @@ async function getMusicPlaylists() {
     const playlists = {
         "current": "78o6nYffU84LaDXu5V3tIh",
         "all-time": "6MpHzCTg0si4e63LU6yC0l",
+        "2026": "6mfdni1VmpNdmW7364Kk70",
         "2025": "3ILugd3oiZeLsqFuQ8p8La",
         "2024": "4DVC4v8cIx73Ym1zSKJwhB",
         "2023": "4efiAHCeCZkvikFpsa4sgj",

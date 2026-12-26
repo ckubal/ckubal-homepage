@@ -3342,7 +3342,7 @@ function showFavoriteMusic(container) {
         const playlists = window.siteData.musicPlaylists.value || window.siteData.musicPlaylists;
         
         // Create ordered list of years for navigation
-        playlistYears = ['current', 'all-time', '2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015'];
+        playlistYears = ['current', 'all-time', '2026', '2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015'];
         availablePlaylists = playlistYears.filter(year => {
             const playlist = playlists[year];
             // tracks are nested in the response
