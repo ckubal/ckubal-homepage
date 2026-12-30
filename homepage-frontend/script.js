@@ -255,7 +255,16 @@ function getIndoorCyclingDescription(activityData, duration, formattedDistance) 
         
         // Remove instructor pattern and clean up (multi-word names included)
         let cleaned = original.replace(/\bwith\s+[a-zA-Z][a-zA-Z.'-]*(?:\s+[a-zA-Z][a-zA-Z.'-]*)*\s*$/i, '').trim();
-        
+
+        // Drop the platform name and duration that Peloton puts in the title
+        // ("Peloton - 63 min Entertainment Ride"); the sentence adds both itself
+        cleaned = cleaned
+            .replace(/\bpeloton\b/ig, ' ')
+            .replace(/\b\d+\s*(?:min(?:ute)?s?|m)\b/ig, ' ')
+            .replace(/\s+/g, ' ')
+            .replace(/^[\s\-–—:|]+|[\s\-–—:|]+$/g, '')
+            .trim();
+
         // For SoulCycle patterns like "FEEL GOOD FRIDAY with Zapporah"
         if (cleaned.toLowerCase().includes('feel good friday')) {
             return 'feel good friday';
